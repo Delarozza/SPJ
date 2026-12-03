@@ -1,0 +1,16 @@
+{
+  "question": "aké je hlavné na Boženstvo v Moldavsku?",
+  "input": "voice",
+  "collections": {
+    "whisper": {
+      "question": "aké je hlavné na Boženstvo v Moldavsku?",
+      "answer": "Aké je hlavné na Boženstvo v Moldavsku je pravoslávne kresťanstvo.",
+      "context": "--- [Úryvok #1 | Zdroj: fleurs-sk-0016-10887878106374120929 (ID: fleurs-sk-0016-10887878106374120929), Časť #0, Podobnosť: 0.798] ---\nhlavným náboženstvom v Moldavsku je pravoslávne kresťanstvo\n\n--- [Úryvok #2 | Zdroj: fleurs-sk-0007-10447712674803734650 (ID: fleurs-sk-0007-10447712674803734650), Časť #0, Podobnosť: 0.331] ---\npomedzi širokými bulvármi budovami so skladenou fasádou a modernými nákupnými centrami sa nachádzajú domy s tradičnými strechami z červenej škridle trh z 18. storočia a staré mešity ako stoly v meste cítiť viac atmosféru stredomorskej európy než súčasného turecka\n\n--- [Úryvok #3 | Zdroj: fleurs-sk-0027-11342265980807105003 (ID: fleurs-sk-0027-11342265980807105003), Časť #0, Podobnosť: 0.294] ---\noplaťte sa urobiť si polhodinovú prechádzku okolo zaujímavej dediny",
+      "chunks_used": [
+        "fleurs-sk-0016-10887878106374120929_c0",
+        "fleurs-sk-0007-10447712674803734650_c0",
+        "fleurs-sk-0027-11342265980807105003_c0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "question": "Ktorý živočích ako prvý vzlietol do vzduchu?",
+  "input": "text",
+  "collections": {
+    "whisper": {
+      "question": "Ktorý živočích ako prvý vzlietol do vzduchu?",
+      "answer": "Mys bol prvým živočíkom, ktorý vzlietol do vzduchu.",
+      "context": "--- [Úryvok #1 | Zdroj: fleurs-sk-0004-10380670665788119466 (ID: fleurs-sk-0004-10380670665788119466), Časť #0, Podobnosť: 0.657] ---\nmys bol prvým živočíkom ktorý vzlietol do vzduchu jeho schopnosť lietať mu pomáhal a ľahšie uniknúť nepriateľom a efektívnejšie si nájsť potravu a partnerov\n\n--- [Úryvok #2 | Zdroj: fleurs-sk-0001-10087018022892355099 (ID: fleurs-sk-0001-10087018022892355099), Časť #0, Podobnosť: 0.421] ---\naj keď ide o chvost mladého dinosaura na vzorke je podľa vedcov perie dospelého jedinca a nie páperie mláďaťa\n\n--- [Úryvok #3 | Zdroj: fleurs-sk-0019-11000734412116932573 (ID: fleurs-sk-0019-11000734412116932573), Časť #0, Podobnosť: 0.314] ---\nstále sa pokúšajú zistiť aká silná bola vzrážka a aký to bude mať vplyv na zem",
+      "chunks_used": [
+        "fleurs-sk-0004-10380670665788119466_c0",
+        "fleurs-sk-0001-10087018022892355099_c0",
+        "fleurs-sk-0019-11000734412116932573_c0"
+      ]
+    },
+    "previous": {
+      "question": "Ktorý živočích ako prvý vzlietol do vzduchu?",
+      "answer": "Živočišné prvky, ktoré vzlietli do vzduchu, sú často označované ako \"los európsky\". Tieto prvky sa vyskytujú menej často, ale v poslednej dobe sa stále vyskúšavajú. Tieto prvky sú často označované ako \"los európsky\" v kontexte, ktorý sa konatá o Nemecku a jeho históriu.",
+      "context": "--- [Úryvok #1 | Zdroj: Nemecko, dlhý tvar Nemecká spolková republika, skr. NSR (v textoch medzinárodnýc (ID: skwiki_sk_688), Časť #58, Podobnosť: 0.521] ---\nhrdzavá. Bobor európsky a vydra riečna sa vyskytujú menej často, v poslednej dobe ale stúpajú ich stavy.\nMnohé veľké cicavce boli v Nemecku vyhubené: tur v roku 1846, medveď hnedý v roku 1835, los európsky bol hojný ešte v stredoveku, divoký kôň bol vyhubený v 19. storočí, zubor lesný na prelome 17. a 18. storočia a vlk v roku 1904.\n\nPopulácia orliaka morského, vtáka, ktorý je v znaku Nemecka, číta asi 500 párov, predovšetkým v Brandenbursku a Meklenbursku-Predpomoransku. Z dravých vtákov sa v Nemecku najviac vyskytuje myšiak hôrny a sokol myšiar, sokol sťahovavý je omnoho vzácnejší. 50 % populácie haje červenej hniezdi práve v Nemecku, ale kvôli intenzifikácii poľnohospodárstva klesajú jej stavy.\nV Nemecku žije mnoho druhov vtákov, ktorí profitujú z prítomnosti človeka, ako napr. holub hrivnák, drozd čierny (pôvodne čisto lesný vták), vrabec domový a sýkorka. Tieto druhy vtákov sú v zime prikrmované, v obchodoch je bohatá ponuka krmiva\n\n--- [Úryvok #2 | Zdroj: Nemecko, dlhý tvar Nemecká spolková republika, skr. NSR (v textoch medzinárodnýc (ID: skwiki_sk_688), Časť #59, Podobnosť: 0.508] ---\nz prítomnosti človeka, ako napr. holub hrivnák, drozd čierny (pôvodne čisto lesný vták), vrabec domový a sýkorka. Tieto druhy vtákov sú v zime prikrmované, v obchodoch je bohatá ponuka krmiva pre vtáky. Rôzne druhy havranov a čajok sa zase priživujú na skládkach. Zvláštnosťou je celosvetovo úplne najsevernejšie hniezdisko plameniakov v Zwillbrocker Venn v Severnom Porýní-Vestfálsku.\n\nKedysi v riekach často sa vyskytujúce lososy boli v priebehu industrializácie v 19. storočí vyhubené, ale v 80. rokoch 20. storočia sa znovu v nemeckých riekach objavili. Poslední jeseter bol v Nemecku ulovený v roku 1969. V rybníkoch sa chovajú napr. kapre, a to už od dôb Rimanov.\n\nNa pobreží Severného a Baltského mora žijúci tuleň obyčajný bol v minulosti takmer vyhubený. V poslednej dobe sa jeho stavy zvýšili na niekoľko tisíc exemplárov.\n\nOchrana prírody\n\nCieľom ochrany prírody je zachovanie prírody a krajiny. Na území Nemecka sa nachádza 14 národných parkov, 19 biosférických rezervácií, 95\n\n--- [Úryvok #3 | Zdroj: Zem (v astronómii písané Zem, inak písané aj zem; iné názvy pozri nižšie) je pla (ID: skwiki_sk_995), Časť #11, Podobnosť: 0.490] ---\ndvíha zemská masa; porucha vo viskóznej vrstve zemského plášťa.\n\nOkrem spomenutých pohybov vykonáva Zem ešte niekoľko ďalších pohybov. Ako teleso slnečnej sústavy sa Zem napríklad zúčastňuje na obehu okolo jadra Galaxie. Obežná dráha Zeme vykonáva pomalý pohyb vyplývajúci z Einsteinovej teórie relativity nazývaný stáčanie perihélia. Po prvýkrát bolo toto stáčanie objavené pri planéte Merkúr.\n\nVznik a vývoj Zeme\n\nZem sa pravdepodobne sformovala podobne ako ostatné terestrické planéty z protoplanetárneho disku, ktorý obklopoval vznikajúce Slnko (praslnko). Slnečný vietor, ktorý vyžarovalo praslnko, sa postaral o odstránenie najľahších prvkov – vodíka a hélia – z vnútorných častí disku. Až do vzdialenosti asi 700 miliónov kilometrov od praslnka zostal len prach tvorený ťažšími prvkami, preto sa z neho utvorili planéty s pevným povrchom. Postupným zhlukovaním vznikli v disku väčšie nepravidelné telesá – planetezimály, z ktorých sa vzájomnými zrážkami sformovali väčšie guľaté telesá – protoplanéty. M. Bizzarro a kol. ukázali, že akrécia Zeme z planetezimál",
+      "chunks_used": [
+        "skwiki_sk_688_c58",
+        "skwiki_sk_688_c59",
+        "skwiki_sk_995_c11"
+      ]
+    },
+    "reference": {
+      "question": "Ktorý živočích ako prvý vzlietol do vzduchu?",
+      "answer": "Hmyz bol prvým živočíchom, ktorý vzlietol do vzduchu.",
+      "context": "--- [Úryvok #1 | Zdroj: fleurs-sk-0004-10380670665788119466 (ID: fleurs-sk-0004-10380670665788119466), Časť #0, Podobnosť: 0.688] ---\nHmyz bol prvým živočíchom, ktorý vzlietol do vzduchu. Jeho schopnosť lietať mu pomáhala ľahšie uniknúť nepriateľom a efektívnejšie si nájsť potravu a partnerov.\n\n--- [Úryvok #2 | Zdroj: fleurs-sk-0001-10087018022892355099 (ID: fleurs-sk-0001-10087018022892355099), Časť #0, Podobnosť: 0.375] ---\nAj keď ide o chvost mladého dinosaura, na vzorke je podľa vedcov perie dospelého jedinca a nie páperie mláďaťa.\n\n--- [Úryvok #3 | Zdroj: fleurs-sk-0019-11000734412116932573 (ID: fleurs-sk-0019-11000734412116932573), Časť #0, Podobnosť: 0.244] ---\nStále sa pokúšajú zistiť, aká silná bola zrážka a aký to bude mať vplyv na Zem.",
+      "chunks_used": [
+        "fleurs-sk-0004-10380670665788119466_c0",
+        "fleurs-sk-0001-10087018022892355099_c0",
+        "fleurs-sk-0019-11000734412116932573_c0"
+      ]
+    },
+    "previous_plus_whisper": {
+      "question": "Ktorý živočích ako prvý vzlietol do vzduchu?",
+      "answer": "Mys bol prvým živočíkom, ktorý vzlietol do vzduchu.",
+      "context": "--- [Úryvok #1 | Zdroj: fleurs-sk-0004-10380670665788119466 (ID: fleurs-sk-0004-10380670665788119466), Časť #0, Podobnosť: 0.657] ---\nmys bol prvým živočíkom ktorý vzlietol do vzduchu jeho schopnosť lietať mu pomáhal a ľahšie uniknúť nepriateľom a efektívnejšie si nájsť potravu a partnerov\n\n--- [Úryvok #2 | Zdroj: Nemecko, dlhý tvar Nemecká spolková republika, skr. NSR (v textoch medzinárodnýc (ID: skwiki_sk_688), Časť #58, Podobnosť: 0.521] ---\nhrdzavá. Bobor európsky a vydra riečna sa vyskytujú menej často, v poslednej dobe ale stúpajú ich stavy.\nMnohé veľké cicavce boli v Nemecku vyhubené: tur v roku 1846, medveď hnedý v roku 1835, los európsky bol hojný ešte v stredoveku, divoký kôň bol vyhubený v 19. storočí, zubor lesný na prelome 17. a 18. storočia a vlk v roku 1904.\n\nPopulácia orliaka morského, vtáka, ktorý je v znaku Nemecka, číta asi 500 párov, predovšetkým v Brandenbursku a Meklenbursku-Predpomoransku. Z dravých vtákov sa v Nemecku najviac vyskytuje myšiak hôrny a sokol myšiar, sokol sťahovavý je omnoho vzácnejší. 50 % populácie haje červenej hniezdi práve v Nemecku, ale kvôli intenzifikácii poľnohospodárstva klesajú jej stavy.\nV Nemecku žije mnoho druhov vtákov, ktorí profitujú z prítomnosti človeka, ako napr. holub hrivnák, drozd čierny (pôvodne čisto lesný vták), vrabec domový a sýkorka. Tieto druhy vtákov sú v zime prikrmované, v obchodoch je bohatá ponuka krmiva\n\n--- [Úryvok #3 | Zdroj: Nemecko, dlhý tvar Nemecká spolková republika, skr. NSR (v textoch medzinárodnýc (ID: skwiki_sk_688), Časť #59, Podobnosť: 0.508] ---\nz prítomnosti človeka, ako napr. holub hrivnák, drozd čierny (pôvodne čisto lesný vták), vrabec domový a sýkorka. Tieto druhy vtákov sú v zime prikrmované, v obchodoch je bohatá ponuka krmiva pre vtáky. Rôzne druhy havranov a čajok sa zase priživujú na skládkach. Zvláštnosťou je celosvetovo úplne najsevernejšie hniezdisko plameniakov v Zwillbrocker Venn v Severnom Porýní-Vestfálsku.\n\nKedysi v riekach často sa vyskytujúce lososy boli v priebehu industrializácie v 19. storočí vyhubené, ale v 80. rokoch 20. storočia sa znovu v nemeckých riekach objavili. Poslední jeseter bol v Nemecku ulovený v roku 1969. V rybníkoch sa chovajú napr. kapre, a to už od dôb Rimanov.\n\nNa pobreží Severného a Baltského mora žijúci tuleň obyčajný bol v minulosti takmer vyhubený. V poslednej dobe sa jeho stavy zvýšili na niekoľko tisíc exemplárov.\n\nOchrana prírody\n\nCieľom ochrany prírody je zachovanie prírody a krajiny. Na území Nemecka sa nachádza 14 národných parkov, 19 biosférických rezervácií, 95",
+      "chunks_used": [
+        "fleurs-sk-0004-10380670665788119466_c0",
+        "skwiki_sk_688_c58",
+        "skwiki_sk_688_c59"
+      ]
+    }
+  }
+}

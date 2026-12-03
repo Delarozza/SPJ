@@ -1,0 +1,7 @@
+{
+  "recordings": 30,
+  "wer": 0.1245674740484429,
+  "cer": 0.039257294429708225,
+  "exact_match": 0.0,
+  "normalized_exact_match": 0.23333333333333334
+}

@@ -1,0 +1,46 @@
+{
+  "question": "Akú nadmorskú výšku má vrch Kremenec?",
+  "input": "text",
+  "collections": {
+    "whisper": {
+      "question": "Akú nadmorskú výšku má vrch Kremenec?",
+      "answer": "Na základe poskytnutého kontextu nie je možné na túto otázku odpovedať.",
+      "context": "--- [Úryvok #1 | Zdroj: fleurs-sk-0019-11000734412116932573 (ID: fleurs-sk-0019-11000734412116932573), Časť #0, Podobnosť: 0.432] ---\nstále sa pokúšajú zistiť aká silná bola vzrážka a aký to bude mať vplyv na zem\n\n--- [Úryvok #2 | Zdroj: fleurs-sk-0018-10933502953306624292 (ID: fleurs-sk-0018-10933502953306624292), Časť #0, Podobnosť: 0.319] ---\nna hovoru s niekým kto je vzdialený tisíce kilometrov používate satelit\n\n--- [Úryvok #3 | Zdroj: fleurs-sk-0021-11115599935509631498 (ID: fleurs-sk-0021-11115599935509631498), Časť #0, Podobnosť: 0.301] ---\nvoda sa po hrádzí rozlieva cez úsek ktorý má šírku 30 metrov",
+      "chunks_used": [
+        "fleurs-sk-0019-11000734412116932573_c0",
+        "fleurs-sk-0018-10933502953306624292_c0",
+        "fleurs-sk-0021-11115599935509631498_c0"
+      ]
+    },
+    "previous": {
+      "question": "Akú nadmorskú výšku má vrch Kremenec?",
+      "answer": "Kremenec má najvyššiu nadmorskú výšku v Nemecku, pričom najvyšším štítom je 1221,06 metrový vrch Vysoký grúň, ktorý vedie hlavná červená turistická značka.",
+      "context": "--- [Úryvok #1 | Zdroj: Nemecko, dlhý tvar Nemecká spolková republika, skr. NSR (v textoch medzinárodnýc (ID: skwiki_sk_688), Časť #45, Podobnosť: 0.571] ---\nnížina sformovaná predovšetkým pred dobou ľadovou, na ktorú naväzuje v strede a na juhu Nemecka zalesnené stredohorie. Najmä v Bavorsku, ale tiež v Bádensku-Württembersku, prechádza táto krajina až do relatívne vysoko položeného severoalpského predhoria a to ďalej do Alpských veľhôr.\n\nPovrch náhľad|vpravo|Zugspitze, najvyšší bod Nemecka (2 962,06 m n. m.)\n\nAlpy sú jedinými veľhorami, ktorých časť leží v Nemecku. Nachádza sa tu aj Zugspitze, ktorý je s najvyšším štítom Nemecka. Stredohorie sa stáva častejším a vyšším smerom zo severu na juh. Najvyšším vrchom stredohoria je Feldberg vo Schwarzwalde s , nasledovaný Großer Arberom v Bavorskom lese s . Štíty dosahujúce viac ako majú okrem toho aj Krušné hory (), Smrčiny () a výnimočne aj Harz, ktoré sú najsevernejšie stredohorie Nemecka s vysokým štítom Brocken. Severnejšie od prahu stredohoria sa týčia iba ojedinelé formácie s výškou väčšou ako , z ktorých je Hagelberg vo Flämingu s 200 metrami najvyšší. Najnižším miestom\n\n--- [Úryvok #2 | Zdroj: Vysoký grúň (Laborecká vrchovina) (ID: skquad_doc_1000008), Časť #0, Podobnosť: 0.550] ---\nCez vrch Vysoký grúň vedie hlavná červená turistická značka, ktorá zároveň vedie po hlavnom karpatskom hrebeni cez najvýchodnejší bod Slovenska – trojmedzie (1207.7 Mnm) na vrchu Kremenec (1221.0 Mnm) a prechádza po slovensko-poľskej štátnej hranici cez viacero vrchov s viacerými panoramatickými vyhliadkami, ako napr. Kamenná lúka (1200.9 Mnm), Jarabá skala (1199.0 Mnm), Ďurkovec (1188.7 Mnm), Pľaša (1162.8 Mnm), ďalej cez Ruské sedlo (801.0 Mnm), vrchy Rypy (1002.7 Mnm), Strop, (1011.2 Mnm), Černiny (929.4 Mnm), Laborecký priesmyk (684.0 Mnm) až k Duklianskemu priesmyku (502.0 Mnm).\n\n--- [Úryvok #3 | Zdroj: Vysoký grúň (Laborecká vrchovina) (ID: skquad_doc_1000009), Časť #0, Podobnosť: 0.550] ---\nCez vrch Vysoký grúň vedie hlavná červená turistická značka, ktorá zároveň vedie po hlavnom karpatskom hrebeni cez najvýchodnejší bod Slovenska – trojmedzie (1207.7 Mnm) na vrchu Kremenec (1221.0 Mnm) a prechádza po slovensko-poľskej štátnej hranici cez viacero vrchov s viacerými panoramatickými vyhliadkami, ako napr. Kamenná lúka (1200.9 Mnm), Jarabá skala (1199.0 Mnm), Ďurkovec (1188.7 Mnm), Pľaša (1162.8 Mnm), ďalej cez Ruské sedlo (801.0 Mnm), vrchy Rypy (1002.7 Mnm), Strop, (1011.2 Mnm), Černiny (929.4 Mnm), Laborecký priesmyk (684.0 Mnm) až k Duklianskemu priesmyku (502.0 Mnm).",
+      "chunks_used": [
+        "skwiki_sk_688_c45",
+        "skquad_doc_1000008_c0",
+        "skquad_doc_1000009_c0"
+      ]
+    },
+    "reference": {
+      "question": "Akú nadmorskú výšku má vrch Kremenec?",
+      "answer": "Na základe poskytnutého kontextu nie je možné na túto otázku odpovedať.",
+      "context": "--- [Úryvok #1 | Zdroj: fleurs-sk-0019-11000734412116932573 (ID: fleurs-sk-0019-11000734412116932573), Časť #0, Podobnosť: 0.370] ---\nStále sa pokúšajú zistiť, aká silná bola zrážka a aký to bude mať vplyv na Zem.\n\n--- [Úryvok #2 | Zdroj: fleurs-sk-0018-10933502953306624292 (ID: fleurs-sk-0018-10933502953306624292), Časť #0, Podobnosť: 0.284] ---\nNa hovor s niekým, kto je vzdialený tisíce kilometrov, používate satelit.\n\n--- [Úryvok #3 | Zdroj: fleurs-sk-0021-11115599935509631498 (ID: fleurs-sk-0021-11115599935509631498), Časť #0, Podobnosť: 0.250] ---\nVoda sa po hrádzi rozlieva cez úsek, ktorý má šírku 30 metrov.",
+      "chunks_used": [
+        "fleurs-sk-0019-11000734412116932573_c0",
+        "fleurs-sk-0018-10933502953306624292_c0",
+        "fleurs-sk-0021-11115599935509631498_c0"
+      ]
+    },
+    "previous_plus_whisper": {
+      "question": "Akú nadmorskú výšku má vrch Kremenec?",
+      "answer": "Kremenec má najvyššiu nadmorskú výšku v Nemecku, pričom najvyšším štítom je 1221,06 metrový vrch Vysoký grúň, ktorý vedie hlavná červená turistická značka.",
+      "context": "--- [Úryvok #1 | Zdroj: Nemecko, dlhý tvar Nemecká spolková republika, skr. NSR (v textoch medzinárodnýc (ID: skwiki_sk_688), Časť #45, Podobnosť: 0.571] ---\nnížina sformovaná predovšetkým pred dobou ľadovou, na ktorú naväzuje v strede a na juhu Nemecka zalesnené stredohorie. Najmä v Bavorsku, ale tiež v Bádensku-Württembersku, prechádza táto krajina až do relatívne vysoko položeného severoalpského predhoria a to ďalej do Alpských veľhôr.\n\nPovrch náhľad|vpravo|Zugspitze, najvyšší bod Nemecka (2 962,06 m n. m.)\n\nAlpy sú jedinými veľhorami, ktorých časť leží v Nemecku. Nachádza sa tu aj Zugspitze, ktorý je s najvyšším štítom Nemecka. Stredohorie sa stáva častejším a vyšším smerom zo severu na juh. Najvyšším vrchom stredohoria je Feldberg vo Schwarzwalde s , nasledovaný Großer Arberom v Bavorskom lese s . Štíty dosahujúce viac ako majú okrem toho aj Krušné hory (), Smrčiny () a výnimočne aj Harz, ktoré sú najsevernejšie stredohorie Nemecka s vysokým štítom Brocken. Severnejšie od prahu stredohoria sa týčia iba ojedinelé formácie s výškou väčšou ako , z ktorých je Hagelberg vo Flämingu s 200 metrami najvyšší. Najnižším miestom\n\n--- [Úryvok #2 | Zdroj: Vysoký grúň (Laborecká vrchovina) (ID: skquad_doc_1000006), Časť #0, Podobnosť: 0.550] ---\nCez vrch Vysoký grúň vedie hlavná červená turistická značka, ktorá zároveň vedie po hlavnom karpatskom hrebeni cez najvýchodnejší bod Slovenska – trojmedzie (1207.7 Mnm) na vrchu Kremenec (1221.0 Mnm) a prechádza po slovensko-poľskej štátnej hranici cez viacero vrchov s viacerými panoramatickými vyhliadkami, ako napr. Kamenná lúka (1200.9 Mnm), Jarabá skala (1199.0 Mnm), Ďurkovec (1188.7 Mnm), Pľaša (1162.8 Mnm), ďalej cez Ruské sedlo (801.0 Mnm), vrchy Rypy (1002.7 Mnm), Strop, (1011.2 Mnm), Černiny (929.4 Mnm), Laborecký priesmyk (684.0 Mnm) až k Duklianskemu priesmyku (502.0 Mnm).\n\n--- [Úryvok #3 | Zdroj: Vysoký grúň (Laborecká vrchovina) (ID: skquad_doc_1000005), Časť #0, Podobnosť: 0.550] ---\nCez vrch Vysoký grúň vedie hlavná červená turistická značka, ktorá zároveň vedie po hlavnom karpatskom hrebeni cez najvýchodnejší bod Slovenska – trojmedzie (1207.7 Mnm) na vrchu Kremenec (1221.0 Mnm) a prechádza po slovensko-poľskej štátnej hranici cez viacero vrchov s viacerými panoramatickými vyhliadkami, ako napr. Kamenná lúka (1200.9 Mnm), Jarabá skala (1199.0 Mnm), Ďurkovec (1188.7 Mnm), Pľaša (1162.8 Mnm), ďalej cez Ruské sedlo (801.0 Mnm), vrchy Rypy (1002.7 Mnm), Strop, (1011.2 Mnm), Černiny (929.4 Mnm), Laborecký priesmyk (684.0 Mnm) až k Duklianskemu priesmyku (502.0 Mnm).",
+      "chunks_used": [
+        "skwiki_sk_688_c45",
+        "skquad_doc_1000006_c0",
+        "skquad_doc_1000005_c0"
+      ]
+    }
+  }
+}
